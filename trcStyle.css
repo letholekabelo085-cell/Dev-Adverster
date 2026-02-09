@@ -1,0 +1,319 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+@media all and (min-width: 400px) {
+
+body{
+    background: linear-gradient(90deg, royalblue, aquamarine)
+}
+
+.nav{
+    padding: 10px 12px ;
+    background: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-bottom: 2px solid rgb(0, 128, 128);
+}
+
+.logo{
+   float: left;
+   border-radius: 10px;
+   width: 20%;
+}
+
+.nav-menus{
+    float: right;
+    padding-top: 15px;
+}
+
+.nav-btns{
+    float: right;
+    gap: 20px;
+    display: flex;
+    padding-top: 7px;
+    padding-left: 20px;
+}
+
+.n-btns{
+    padding: 10px 12px;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0px 0px 4px black;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.n-btns:active{
+    box-shadow: 6px 6px 6px rgb(97, 97, 97);
+}
+
+.log-in{
+    background: white;
+    color: teal;
+}
+
+.sign-up{
+    background:teal;
+    text-shadow: 0px 0px 4px black;
+    color: rgb(255, 255, 255);
+}
+
+.nav-menu{
+    text-decoration: none;
+    color: teal;
+    padding: 10px 12px;
+    border-radius: 15px;
+    transition: 0.3s;
+    background: #eee;
+}
+
+.nav-menu:hover{
+    background: #ddd;
+}
+
+.header-sec{
+    width: 94%;
+    height: 490px;
+    background: linear-gradient(124deg, rgba(255, 255, 255, 0.89) 50%,  transparent 50%),
+                url("business") ;
+    background-position: center;
+    background-size: cover;
+    margin-top: 80px;
+    padding: 70px 35px 0 35px;
+
+}
+
+.innner-h-sec{
+    margin: 0 auto;
+    width: 50%;
+    height: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.644);
+    backdrop-filter: blur(2px);
+    text-align: center;
+}
+
+.headtopic{
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #444;
+    text-align: center;
+}
+
+.headinfo{
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.subs{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: #444;
+}
+.getstartedbtn{
+    padding: 14px 20px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    background: #008080;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.getstartedbtn:active{
+    box-shadow: 5px 5px 5px black;
+}    
+small{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.about-sec{
+    text-align: left;
+}
+.a-sec{
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #444;
+    display: flex;
+    background: rgb(255, 255, 255);
+    border-radius: 50px;
+    padding: 20px;
+    margin: 0 auto;
+    width: 92%;
+}
+.asec-p{
+    width: 600px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+.asec-img{
+    width: 40%;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.gets-sec{
+    text-align: center;
+}
+.gs-sec{
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #444;
+    display: flex;
+    background: rgb(255, 255, 255);
+    border-radius: 50px;
+    padding: 20px;
+    margin: 0 auto;
+    width: 92%;
+}
+.asec-img2{
+    width: 30%;
+    height: 30%;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.inst{
+    width: 100%;
+}
+.list{
+    text-align: left;
+    padding: 50px 20px 0 0;
+
+}
+.learnmore-btns{
+    padding: 15px 20px;
+    font-size: 23px;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(90deg, royalblue,dodgerblue, teal);
+}
+.sm-blur{
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.726);
+    backdrop-filter: blur(5px);
+}
+.signup-modal{
+    background: white;
+    padding: 20px;
+    text-align: center;
+    color: rgb(63, 63, 63);
+    border-radius: 8px;
+    position: relative;
+    width: 60%;
+    top: 80px;
+    margin: 0 auto;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.fa-user-circle{
+    font-size: 6em;
+}
+input{
+    padding: 7px 13px;
+    border-radius: 3px;
+    width: 25%;
+    border: none;
+    outline: #008080;
+    border-bottom: 3px dotted rgb(187, 187, 187);
+}
+label{
+    font-size: 20px;
+}
+.prcdBtn{
+    background: linear-gradient(90deg, royalblue,dodgerblue, teal);
+    padding: 7px 13px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: none;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(0, 0, 0);
+    border-right: 3px solid rgb(0, 0, 0);
+    border-radius: 6px;
+}
+.prcdBtn:active{
+    border: none;
+    border-top: 3px solid rgb(0, 0, 0);
+    border-left: 3px solid rgb(0, 0, 0);
+}
+
+}
+
+
+
+
+/*Style for mobiles*/
+@media all and (max-width: 400px) {
+    body{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .logo{
+        margin: 0 auto;
+        text-align: center;
+        width: 80%;
+    }    
+    .nav-menus{
+        margin: 0 auto;
+        display: none;
+    }
+    .nav-btns{
+        padding: 10px;
+        margin: 0 auto;
+        float: none;
+    }
+    .n-btns{
+        padding: 6px 10px;
+        border-radius: 6px;
+        border: none;
+        box-shadow: 0px 0px 4px black;
+    }
+    .nav{
+        padding: 20px;
+        text-align: center;
+        background: white;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #444;
+        border-bottom: 2px solid rgb(0, 128, 128);
+    }
+    .log-in{
+        background: white;
+        color: teal;
+    }
+    .n-btns:active{
+        box-shadow: 6px 6px 6px rgb(97, 97, 97);
+    }
+    .sign-up{
+        background:teal;
+        text-shadow: 0px 0px 4px black;
+        color: rgb(255, 255, 255);
+    }
+    .header-sec{
+        padding: 20px 10px;
+        text-align: center;
+        background: linear-gradient(to top, rgba(255, 255, 255, 0.61), transparent),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.774), transparent),
+                    url("business");
+    }
+    .headtopic{
+        font-size: 25px;
+    }
+    .getstartedbtn{
+        border: none;
+        background: teal;
+        color: white;
+        border-radius: 5px;
+        padding: 7px 12px;
+        font-size: 17px;
+    }
+}
